@@ -127,8 +127,8 @@ services:
 
 2. **Verify DNS/SSL**:
    ```bash
-   curl -I https://meeting.wisdommlpe.site
-   curl -I https://meeting.wisdommlpe.site/api/health
+   curl -I https://meeting.wisdom.mlpe.site
+   curl -I https://meeting.wisdom.mlpe.site/api/health
    ```
 
 3. **Check if port 3001 is listening**:

@@ -18,7 +18,7 @@ const corsOptions = {
   origin: function (origin, callback) {
     const allowedOrigins = process.env.CORS_ORIGIN 
       ? process.env.CORS_ORIGIN.split(',').map(o => o.trim())
-      : ['https://meeting.wisdommlpe.site', 'https://dev.meeting.wisdommlpe.site'];
+      : ['https://meeting.wisdom.mlpe.site', 'https://dev.meeting.wisdom.mlpe.site'];
     
     // Add localhost for development
     if (process.env.NODE_ENV !== 'production') {

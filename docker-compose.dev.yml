@@ -8,7 +8,7 @@ services:
       - .env.dev
     environment:
       - PORT=3001
-      - CORS_ORIGIN=https://dev.meeting.wisdommlpe.site
+      - CORS_ORIGIN=https://dev.meeting.wisdom.mlpe.site
     networks:
       - meeting-summary-internal-dev
       - infra
@@ -25,18 +25,18 @@ services:
       - web
       - meeting-summary-internal-dev
     environment:
-      - VITE_API_URL=https://dev.meeting.wisdommlpe.site
+      - VITE_API_URL=https://dev.meeting.wisdom.mlpe.site
     labels:
       - "traefik.enable=true"
       - "traefik.docker.network=web"
-      - "traefik.http.routers.meeting-summary-dev.rule=Host(`dev.meeting.wisdommlpe.site`)"
+      - "traefik.http.routers.meeting-summary-dev.rule=Host(`dev.meeting.wisdom.mlpe.site`)"
       - "traefik.http.routers.meeting-summary-dev.entrypoints=websecure"
       - "traefik.http.routers.meeting-summary-dev.tls=true"
       - "traefik.http.routers.meeting-summary-dev.tls.certresolver=myresolver"
       - "traefik.http.services.meeting-summary-dev.loadbalancer.server.port=80"
       - "traefik.http.routers.meeting-summary-dev.service=meeting-summary-dev"
       # HTTP to HTTPS redirect
-      - "traefik.http.routers.meeting-summary-dev-http.rule=Host(`dev.meeting.wisdommlpe.site`)"
+      - "traefik.http.routers.meeting-summary-dev-http.rule=Host(`dev.meeting.wisdom.mlpe.site`)"
       - "traefik.http.routers.meeting-summary-dev-http.entrypoints=web"
       - "traefik.http.routers.meeting-summary-dev-http.middlewares=redirect-to-https"
       - "traefik.http.routers.meeting-summary-dev-http.service=meeting-summary-dev"
