@@ -1,7 +1,7 @@
 # Refresh Dev Data
 #
 # Copies the production database into the dev database, users included, so
-# dev.meeting.wisdommlpe.site shows the same data as production.
+# dev.meeting.wisdom.mlpe.site shows the same data as production.
 #
 # - Production is only read (mongodump); nothing is written to it.
 # - The dev database is backed up first; each production collection then

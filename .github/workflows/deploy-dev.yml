@@ -102,7 +102,7 @@ jobs:
           tags: ${{ steps.meta-frontend.outputs.tags }}
           labels: ${{ steps.meta-frontend.outputs.labels }}
           build-args: |
-            VITE_API_URL=https://dev.meeting.wisdommlpe.site
+            VITE_API_URL=https://dev.meeting.wisdom.mlpe.site
 
       # Build and push API image
       - name: Extract metadata for API

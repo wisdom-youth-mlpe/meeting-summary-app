@@ -73,7 +73,7 @@ The following files are no longer used and can be safely archived or deleted:
    PORT=3001
 
    # CORS Configuration
-   CORS_ORIGIN=https://meeting.wisdommlpe.site
+   CORS_ORIGIN=https://meeting.wisdom.mlpe.site
    ```
 
 2. **Reinstall dependencies** to remove googleapis:

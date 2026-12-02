@@ -8,7 +8,7 @@ services:
       - .env
     environment:
       - PORT=3001
-      - CORS_ORIGIN=https://meeting.wisdommlpe.site
+      - CORS_ORIGIN=https://meeting.wisdom.mlpe.site
     networks:
       - meeting-summary-internal
       - infra
@@ -25,17 +25,17 @@ services:
       - web
       - meeting-summary-internal
     environment:
-      - VITE_API_URL=https://meeting.wisdommlpe.site
+      - VITE_API_URL=https://meeting.wisdom.mlpe.site
     labels:
       - "traefik.enable=true"
       - "traefik.docker.network=web"
-      - "traefik.http.routers.meeting-summary.rule=Host(`meeting.wisdommlpe.site`)"
+      - "traefik.http.routers.meeting-summary.rule=Host(`meeting.wisdom.mlpe.site`)"
       - "traefik.http.routers.meeting-summary.entrypoints=websecure"
       - "traefik.http.routers.meeting-summary.tls=true"
       - "traefik.http.routers.meeting-summary.tls.certresolver=myresolver"
       - "traefik.http.services.meeting-summary.loadbalancer.server.port=80"
       # HTTP to HTTPS redirect
-      - "traefik.http.routers.meeting-summary-http.rule=Host(`meeting.wisdommlpe.site`)"
+      - "traefik.http.routers.meeting-summary-http.rule=Host(`meeting.wisdom.mlpe.site`)"
       - "traefik.http.routers.meeting-summary-http.entrypoints=web"
       - "traefik.http.routers.meeting-summary-http.middlewares=redirect-to-https"
       - "traefik.http.middlewares.redirect-to-https.redirectscheme.scheme=https"
